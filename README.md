@@ -66,4 +66,4 @@ vercel.json     hosting config (only used by Vercel)
 - Activity log (who changed what)
 - Two-step login for the admin
 - Content Security Policy and automatic daily backups to cloud storage
-- Urdu language and right-to-left layout
+- Urdu language and right-to-left layout 
