@@ -1,0 +1,61 @@
+@import '@fontsource-variable/bricolage-grotesque';
+@import '@fontsource-variable/instrument-sans';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Colours are stored as "R G B" so Tailwind can add transparency. */
+:root,
+[data-theme='light'] {
+  --paper: 246 247 244;
+  --panel: 255 255 255;
+  --ink: 17 38 43;
+  --mute: 98 116 120;
+  --line: 218 224 222;
+  --brand: 14 107 107;
+  --brand-ink: 255 255 255;
+  --signal: 214 140 24;
+  --danger: 190 52 52;
+  color-scheme: light;
+}
+
+[data-theme='dark'] {
+  --paper: 12 27 30;
+  --panel: 19 40 44;
+  --ink: 232 240 238;
+  --mute: 142 164 166;
+  --line: 40 66 70;
+  --brand: 74 190 184;
+  --brand-ink: 8 30 32;
+  --signal: 240 178 70;
+  --danger: 240 120 120;
+  color-scheme: dark;
+}
+
+@layer base {
+  html,
+  body,
+  #root {
+    height: 100%;
+  }
+  body {
+    @apply bg-paper font-sans text-ink antialiased;
+  }
+  h1,
+  h2,
+  h3 {
+    @apply font-display tracking-tight;
+  }
+  :focus-visible {
+    outline: 2px solid rgb(var(--brand));
+    outline-offset: 2px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    transition: none !important;
+    animation: none !important;
+  }
+}
